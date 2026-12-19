@@ -36,6 +36,12 @@
 dsh plugin --profile desktop add link:<本目录路径>
 ```
 
+也可以直接从 GitHub 安装（已实测：在隔离的 web profile 里 `add` 成功后自动加入 `dsh.profile.bundles`）：
+
+```bash
+dsh plugin --profile web add github:vecyang1/dsh-agent-team-toggle
+```
+
 `cordis.patch.yml` 在启用时插入一行 `agent-team-toggle → @local/dsh-agent-team-toggle`；停用/卸载即整行移除，无残留。安装后刷新 DSH Web 页面即可看到左下角的开关。
 
 ## 验证
