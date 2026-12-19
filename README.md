@@ -1,5 +1,8 @@
 # dsh-agent-team-toggle
 
+[![Release](https://img.shields.io/github/v/release/vecyang1/dsh-agent-team-toggle)](https://github.com/vecyang1/dsh-agent-team-toggle/releases/latest)
+
+
 把 DeepSeek Harness 的「智能体团队协作」开关从模型菜单里请出来，常驻在输入框左下角（`conversation.input.left`，紧挨 `dsh-peak-hours` 的总时长胶囊），一眼看到开/关，一次点击切换。
 
 - 状态读取与原生菜单完全同源：`useProjection('agentTeam')`（有对象 = 开启，`undefined` = 关闭）。

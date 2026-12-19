@@ -12,7 +12,9 @@
     "index.js",
     "client.js",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
   ],
   "dsh": {
     "bundle": {
@@ -28,5 +30,11 @@
   },
   "scripts": {
     "test": "node --test test/client.smoke.test.mjs"
-  }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vecyang1/dsh-agent-team-toggle.git"
+  },
+  "homepage": "https://github.com/vecyang1/dsh-agent-team-toggle#readme"
 }
