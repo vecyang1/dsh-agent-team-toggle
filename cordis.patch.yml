@@ -1,0 +1,5 @@
+# Activated into the user Cordis config when the bundle is enabled; disabling
+# the bundle removes this row and therefore the whole plugin.
+- insert:
+    - id: agent-team-toggle
+      name: '@local/dsh-agent-team-toggle'
